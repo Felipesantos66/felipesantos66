@@ -1,0 +1,13 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.bundle/
+vendor/
+.DS_Store
+node_modules/
+*.gem
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
